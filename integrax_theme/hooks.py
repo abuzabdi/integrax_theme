@@ -7,6 +7,7 @@ app_license = "mit"
 
 
 app_include_css = "/assets/integrax_theme/css/integrax_theme.css"
+app_include_js = "/assets/integrax_theme/js/integrax_launcher.js"
 web_include_css = "/assets/integrax_theme/css/integrax_theme.css"
 
 app_logo_url = "/assets/integrax_theme/images/integrax_logo.png"
@@ -17,6 +18,15 @@ app_logo_url = "/assets/integrax_theme/images/integrax_logo.png"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
+add_to_apps_screen = [
+    {
+        "name": "integrax_launcher",
+        "logo": "/assets/integrax_theme/images/integrax_logo.png",
+        "title": "IntegraX",
+        "route": "/launcher",
+    }
+]
+
 # add_to_apps_screen = [
 # 	{
 # 		"name": "integrax_theme",
