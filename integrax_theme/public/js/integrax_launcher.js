@@ -19,7 +19,7 @@
     if (!sidebar.querySelector(".ix-back-launcher")) {
       const btnWrap = document.createElement("div");
       btnWrap.className = "ix-back-launcher";
-      btnWrap.style.cssText = "padding: 8px 10px 10px 10px; border-bottom: 1px solid var(--ix-navy-lighter, #223a5c); margin-bottom: 6px;";
+      btnWrap.style.cssText = "padding: 8px 10px 10px 10px; border-bottom: 1px solid var(--ix-border, #dce4ee); margin-bottom: 6px;";
       btnWrap.innerHTML = `
         <a href="/launcher" style="
           display: flex; align-items: center; gap: 8px;

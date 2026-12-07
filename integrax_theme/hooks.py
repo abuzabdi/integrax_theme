@@ -6,9 +6,9 @@ app_email = "info@napnux.com"
 app_license = "mit"
 
 
-app_include_css = "/assets/integrax_theme/css/integrax_theme.css"
-app_include_js = "/assets/integrax_theme/js/integrax_launcher.js"
-web_include_css = "/assets/integrax_theme/css/integrax_theme.css"
+app_include_css = "/assets/integrax_theme/css/integrax_theme.css?v=1.2.4"
+app_include_js = "/assets/integrax_theme/js/integrax_launcher.js?v=1.2.4"
+web_include_css = "/assets/integrax_theme/css/integrax_theme.css?v=1.2.4"
 
 app_logo_url = "/assets/integrax_theme/images/integrax_logo.png"
 
@@ -41,11 +41,11 @@ add_to_apps_screen = [
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/integrax_theme/css/integrax_theme.css"
+# app_include_css = "/assets/integrax_theme/css/integrax_theme.css?v=1.2.4"
 # app_include_js = "/assets/integrax_theme/js/integrax_theme.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/integrax_theme/css/integrax_theme.css"
+# web_include_css = "/assets/integrax_theme/css/integrax_theme.css?v=1.2.4"
 # web_include_js = "/assets/integrax_theme/js/integrax_theme.js"
 
 # include custom scss in every website theme (without file extension ".scss")
